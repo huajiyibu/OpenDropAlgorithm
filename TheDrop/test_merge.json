@@ -1,0 +1,5 @@
+[
+  {"cmd": "CREATE", "id": "D1", "pos": [0, 0]},
+  {"cmd": "CREATE", "id": "D2", "pos": [0, 7]},
+  {"cmd": "MERGE", "droplet1": "D1", "droplet2": "D2", "new_id": "D3", "target": [7, 3]}
+]

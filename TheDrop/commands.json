@@ -1,0 +1,18 @@
+[
+  {
+    "cmd": "CREATE",
+    "id": "d1",
+    "pos": [
+      0,
+      0
+    ]
+  },
+  {
+    "cmd": "MOVE",
+    "droplet": "d1",
+    "target": [
+      7,
+      7
+    ]
+  }
+]

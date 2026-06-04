@@ -1,0 +1,6 @@
+[
+  {"cmd": "CREATE", "id": "D1", "pos": [0, 0]},
+  {"cmd": "CREATE", "id": "D2", "pos": [15, 7]},
+  {"cmd": "MOVE", "id": "D1", "target": [15, 7], "timeout": 5000},
+  {"cmd": "MOVE", "id": "D2", "target": [0, 0], "timeout": 5000}
+]
